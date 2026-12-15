@@ -1,4 +1,3 @@
-# coughyyee
 # 💫 About Me:
 <br>I am a Computer Science Engineering student interested in software development, full-stack web development, artificial intelligence, IoT, and creative design. I enjoy learning new technologies, building practical applications, solving problems, and transforming ideas into working digital products.<br><br>SOCIAL LINKS:<br>GitHub: https://github.com/Sidharth-Santhosh<br>LinkedIn: https://www.linkedin.com/in/sidharth-santhosh-104b30290/<br>
 
